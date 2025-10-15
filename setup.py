@@ -1,4 +1,8 @@
 from setuptools import setup, find_packages
+
+
+
+
 from typing import List
 
 with open('README.md', 'r', encoding='utf-8') as f:
@@ -8,8 +12,8 @@ with open('README.md', 'r', encoding='utf-8') as f:
 __version__ = "0.0.4"
 REPO_NAME = "mongodbconnectorpkg"
 PKG_NAME= "databaseautomation"
-AUTHOR_USER_NAME = "sunnysavita10"
-AUTHOR_EMAIL = "sunny.savita@ineuron.ai"
+AUTHOR_USER_NAME = "amyjaiz"
+AUTHOR_EMAIL = "jaiswalaman46@yahoo.com"
 
 setup(
     name=PKG_NAME,
